@@ -1,0 +1,7 @@
+{
+  "name": "Blue Dot Live — Music Finder",
+  "description": "A calm, intelligent live music discovery engine that connects you to the local scene using grounded AI search.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
